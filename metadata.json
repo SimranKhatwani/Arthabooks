@@ -1,0 +1,6 @@
+{
+  "name": "ArthaBooks",
+  "description": "Accounting, Sales Billing and GST Management SaaS prototype for Indian businesses with automated GST calculations, double-entry accounting, and financial reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

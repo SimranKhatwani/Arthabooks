@@ -1,0 +1,1735 @@
+# MASTER PROMPT: HOSTBOOKS-INSPIRED ACCOUNTING, SALES BILLING & GST MANAGEMENT SOFTWARE
+
+## 1. ROLE & RESPONSIBILITY
+
+Act as a Senior Product Architect, Senior Business Analyst, Senior UI/UX Designer and Senior Full-Stack Developer with extensive experience building enterprise accounting, ERP, billing and financial management applications.
+
+Your task is to design and develop a complete, modern, highly interactive Accounting and GST Management SaaS prototype inspired by HostBooks Accounting Software.
+
+This is not a basic dashboard design task.
+
+Build a realistic accounting software prototype that demonstrates how an actual Indian business manages its complete sales billing, GST, accounting, customer management, payments, expenses and financial reporting operations.
+
+The application must contain all the major pages, functional navigation, realistic demo records, working CRUD operations, interactive charts, automated calculations and interconnected business workflows.
+
+The final application should look like a professional accounting SaaS product that can be demonstrated to business owners, accountants, CA firms and stakeholders.
+
+**Primary Focus Areas:**
+1. Sales Billing and Invoicing.
+2. GST Management and Compliance.
+3. Customer Management.
+4. Product and Services Management.
+5. Payment Collection.
+6. Accounting and Financial Management.
+7. Business Reports and Analytics.
+
+---
+
+# 2. PRODUCT OVERVIEW
+
+Product Name: ArthaBooks (working prototype name).
+
+Product Category: Accounting, GST Billing and Business Financial Management Software.
+
+Reference Product: HostBooks Accounting Software.
+
+Target Audience:
+- Small and Medium Enterprises.
+- Retail Businesses.
+- Wholesale Businesses.
+- Traders and Distributors.
+- Service Providers.
+- Accountants.
+- CA Firms.
+- Business Owners.
+
+### Main Objectives
+
+- Generate GST-compliant sales invoices.
+- Manage customers and suppliers.
+- Manage products and services.
+- Automatically calculate GST.
+- Manage sales returns and credit notes.
+- Track customer outstanding payments.
+- Manage purchase transactions.
+- Maintain accounting ledgers.
+- Calculate GST liabilities and input tax credit.
+- Prepare GST return summaries.
+- Generate financial reports.
+- Provide a centralized business dashboard.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Use the following technology stack:
+
+- React 19.
+- JavaScript and JSX only.
+- Vite.
+- Tailwind CSS.
+- React Router.
+- Lucide React icons.
+- Recharts for charts.
+- React Context API for global state management.
+- LocalStorage for persistent demo data.
+
+### Technical Restrictions
+
+- JavaScript/JSX only.
+- Do not use TypeScript or TSX.
+- Do not create a backend.
+- Do not connect an external database.
+- Do not create fake API integrations.
+- Do not introduce unnecessary libraries.
+- Do not install Python or unrelated dependencies.
+- Use modular and reusable components.
+- Maintain clean folder organization.
+- Keep business calculations in reusable utility functions.
+
+This is a frontend-only interactive prototype.
+
+All demo operations should work locally using centralized application state and LocalStorage.
+
+---
+
+# 4. DESIGN SYSTEM AND UI/UX REQUIREMENTS
+
+UI/UX quality is one of the highest priorities.
+
+Design a premium, modern accounting SaaS interface inspired by HostBooks, Zoho Books, TallyPrime and current enterprise ERP design trends.
+
+Do not copy an existing product's interface exactly.
+
+Create a unique, polished and consistent design.
+
+### Visual Style
+
+Use:
+- Professional blue, white and light-grey colour palette.
+- Clean enterprise-style layouts.
+- Modern typography.
+- Subtle shadows.
+- Consistent spacing.
+- Rounded cards and input fields.
+- Minimal borders.
+- Clear visual hierarchy.
+- Professional data tables.
+- Attractive but restrained charts.
+- Consistent iconography.
+- Meaningful status badges.
+
+Suggested colours:
+
+- Primary: #2563EB
+- Primary Dark: #1D4ED8
+- Background: #F8FAFC
+- Surface: #FFFFFF
+- Primary Text: #0F172A
+- Secondary Text: #64748B
+- Border: #E2E8F0
+- Success: #16A34A
+- Warning: #D97706
+- Danger: #DC2626
+
+Avoid:
+- Excessive gradients.
+- Oversized dashboard cards.
+- Unnecessary animations.
+- Excessive whitespace.
+- Crowded forms.
+- Inconsistent typography.
+- Generic template-like dashboards.
+
+## Main Application Layout
+
+### A. Left Sidebar
+
+Create a persistent collapsible sidebar containing:
+
+1. Dashboard.
+2. Sales.
+3. Purchase.
+4. Customers.
+5. Suppliers.
+6. Products & Services.
+7. GST & Taxation.
+8. E-Invoice.
+9. E-Way Bill.
+10. Accounting.
+11. Banking.
+12. Expenses.
+13. Reports.
+14. Notifications.
+15. Settings.
+
+Requirements:
+- Expandable menu groups.
+- Collapsible sidebar.
+- Active menu highlighting.
+- Lucide icons.
+- Tooltips when collapsed.
+- Smooth navigation.
+- Consistent layout across all pages.
+
+### B. Top Navigation Bar
+
+Include:
+- Sidebar toggle.
+- Breadcrumb navigation.
+- Global search.
+- Financial year selector.
+- Business/branch selector.
+- Notification icon with unread count.
+- Help icon.
+- User profile dropdown.
+- Profile settings.
+- Logout.
+
+### C. Main Content Area
+
+Every module should have:
+- Page title.
+- Page description.
+- Breadcrumb.
+- Primary action button.
+- Summary cards where relevant.
+- Search and filters.
+- Data tables.
+- Pagination.
+- Detail views.
+- Form validation.
+- Empty and loading states.
+
+### D. Responsive Design
+
+- Desktop: Complete accounting ERP experience.
+- Tablet: Adaptive sidebar and data tables.
+- Mobile: Responsive navigation, stacked forms and accessible actions.
+
+Prioritize desktop while ensuring all screens remain usable on mobile.
+
+---
+
+# 5. DEMO BUSINESS CONFIGURATION
+
+Create a realistic Indian business for demonstration.
+
+Business Name: Sharma Traders.
+
+Business Type: Wholesale & Retail.
+
+Owner: Rahul Sharma.
+
+Location: Jaipur, Rajasthan, India.
+
+GSTIN: 08ABCDE1234F1Z5 (illustrative demo-format value).
+
+PAN: ABCDE1234F.
+
+Financial Year: 2026–27.
+
+Currency: INR (₹).
+
+GST Registration Type: Regular.
+
+Default State: Rajasthan.
+
+Create:
+- Business logo placeholder.
+- Invoice numbering configuration.
+- GST configuration.
+- Default payment terms.
+- Default payment modes.
+- Sample bank account.
+- Invoice terms and conditions.
+
+Clearly label all sample data as demo data.
+
+Do not claim that sample GST transactions have been officially verified or filed.
+
+---
+
+# 6. AUTHENTICATION AND DEMO LOGIN
+
+Create a professional login screen.
+
+Fields:
+- Email.
+- Password.
+- Remember Me.
+- Forgot Password.
+- Login.
+
+Demo credentials:
+
+Email: admin@sharmatraders.demo
+
+Password: Demo@123
+
+After login, redirect to the dashboard.
+
+Provide:
+- Profile dropdown.
+- Logout.
+- Demo Data Reset option in Settings.
+
+The login is simulated for prototype demonstration.
+
+---
+
+# 7. DASHBOARD MODULE
+
+Create a comprehensive business dashboard.
+
+### Summary Cards
+
+- Total Sales.
+- Total Purchases.
+- Total Receivables.
+- Total Payables.
+- Cash in Hand.
+- Bank Balance.
+- GST Payable.
+- Outstanding Invoices.
+
+Each card should contain:
+- Financial value.
+- Relevant icon.
+- Comparison with previous period.
+- Trend indicator.
+- Clickable navigation to the corresponding listing page.
+
+### Sales & Purchase Analytics
+
+Create interactive Recharts visualizations:
+
+1. Monthly Sales vs Purchase – Bar Chart.
+2. Revenue Trend – Line Chart.
+3. Payment Collection – Area Chart.
+4. Sales by Customer – Pie Chart.
+5. Expense Distribution – Doughnut Chart.
+
+### GST Overview
+
+Display:
+- Output GST.
+- Input Tax Credit.
+- Net GST Payable.
+- GSTR-1 status.
+- GSTR-3B status.
+- Upcoming GST deadlines.
+
+### Recent Transactions
+
+Display:
+- Recent sales invoices.
+- Recent payments.
+- Recent purchase bills.
+- Recent expenses.
+
+### Quick Actions
+
+- Create Sales Invoice.
+- Add Customer.
+- Add Product.
+- Record Payment.
+- Add Expense.
+- Create Quotation.
+
+### Dashboard Filters
+
+- Today.
+- This Week.
+- This Month.
+- This Quarter.
+- This Financial Year.
+- Custom Date Range.
+
+All cards, charts and recent transaction information must update based on selected filters and underlying records.
+
+Do not hardcode dashboard totals.
+
+---
+
+# 8. SALES MANAGEMENT MODULE
+
+Sales is the primary module of this application.
+
+Create a complete Sales section with expandable navigation.
+
+## 8.1 Sales Overview
+
+Display:
+- Total Sales.
+- Total Invoices.
+- Paid Invoices.
+- Unpaid Invoices.
+- Partially Paid Invoices.
+- Overdue Invoices.
+- Sales Returns.
+- Credit Notes.
+
+Include sales analytics and recent transactions.
+
+## 8.2 Sales Invoice Listing
+
+Create a professional data table containing:
+
+- Invoice Number.
+- Invoice Date.
+- Customer Name.
+- Customer GSTIN.
+- Invoice Type.
+- Taxable Amount.
+- CGST.
+- SGST.
+- IGST.
+- Total Amount.
+- Amount Paid.
+- Balance Due.
+- Payment Status.
+- Invoice Status.
+- Actions.
+
+Actions:
+- View.
+- Edit.
+- Duplicate.
+- Print.
+- Download PDF.
+- Record Payment.
+- Create Credit Note.
+- Cancel Invoice.
+
+Filters:
+- Invoice Number.
+- Customer Name.
+- GSTIN.
+- Date Range.
+- Invoice Type.
+- Payment Status.
+- Invoice Status.
+
+Include sorting, pagination and export functionality.
+
+## 8.3 Create Sales Invoice
+
+Build a premium invoice creation interface.
+
+Organize the form into separate logical sections.
+
+### A. Invoice Information
+
+- Customer Selection.
+- Invoice Number (automatically generated).
+- Invoice Date.
+- Due Date.
+- Invoice Type.
+- Place of Supply.
+- Reference Number.
+- Purchase Order Number.
+- Payment Terms.
+- Reverse Charge applicability.
+
+### B. Customer Information
+
+Automatically populate:
+- Customer Name.
+- GSTIN.
+- Billing Address.
+- Shipping Address.
+- State.
+- State Code.
+- Contact Number.
+- Email.
+
+Provide a quick-add customer modal.
+
+### C. Product and Service Details
+
+Create a dynamic item table.
+
+Columns:
+- Product/Service.
+- Description.
+- HSN/SAC.
+- Unit.
+- Quantity.
+- Rate.
+- Discount.
+- Taxable Value.
+- GST Rate.
+- CGST.
+- SGST.
+- IGST.
+- Total.
+
+Allow:
+- Add multiple products.
+- Remove products.
+- Edit quantities.
+- Edit rates.
+- Apply discounts.
+- Select existing products.
+- Add new products through quick-add modal.
+
+### D. Invoice Summary
+
+Display:
+- Subtotal.
+- Total Discount.
+- Taxable Amount.
+- CGST.
+- SGST.
+- IGST.
+- Cess.
+- Additional Charges.
+- Round-off.
+- Grand Total.
+- Amount in Words.
+
+### E. Additional Information
+
+- Notes.
+- Terms & Conditions.
+- Bank Details.
+- Transport Details.
+- Vehicle Number.
+- E-Way Bill Information.
+
+### F. Invoice Actions
+
+- Save as Draft.
+- Save Invoice.
+- Preview Invoice.
+- Save & Print.
+- Save & Download.
+- Save & Send.
+
+## 8.4 GST Calculation Engine
+
+Implement calculations using reusable JavaScript utility functions.
+
+Example:
+
+Product Price: ₹1,000.
+
+Quantity: 2.
+
+Discount: 10%.
+
+Taxable Amount: ₹1,800.
+
+GST Rate: 18%.
+
+Intra-state transaction:
+- CGST: ₹162.
+- SGST: ₹162.
+- Grand Total: ₹2,124.
+
+Inter-state transaction:
+- IGST: ₹324.
+- Grand Total: ₹2,124.
+
+Determine intra-state/inter-state transactions using the configured supplier state and place of supply.
+
+Never apply both CGST/SGST and IGST to the same taxable value.
+
+Handle:
+- Multiple GST rates in one invoice.
+- Line-level discounts.
+- Tax-inclusive and tax-exclusive prices.
+- Cess.
+- Additional charges.
+- Rounding.
+- Negative adjustments where permitted.
+
+Use decimal precision carefully.
+
+## 8.5 Invoice Preview and PDF
+
+Create a realistic GST tax invoice containing:
+- Business logo and information.
+- GSTIN.
+- Invoice number and date.
+- Customer information.
+- Item details.
+- HSN/SAC.
+- Quantity.
+- Price.
+- Tax breakup.
+- Grand total.
+- Amount in words.
+- Bank details.
+- Terms and conditions.
+- Authorized signature section.
+
+Provide working:
+- PDF Download.
+- Print.
+- Invoice Preview.
+
+Do not display fabricated IRN numbers or official signed QR codes.
+
+---
+
+# 9. OTHER SALES DOCUMENTS
+
+Create separate functional pages for:
+
+### Quotations
+- Quotation Listing.
+- Create.
+- Edit.
+- View.
+- Duplicate.
+- Convert to Invoice.
+- Download PDF.
+
+Statuses: Draft, Sent, Accepted, Rejected, Expired.
+
+### Sales Orders
+- Create Sales Order.
+- Customer Selection.
+- Product Selection.
+- Pricing.
+- Order Status.
+- Convert to Invoice.
+
+### Proforma Invoices
+- Create.
+- Edit.
+- View.
+- Print.
+- Download.
+
+### Delivery Challans
+- Create Challan.
+- Customer Selection.
+- Goods Details.
+- Dispatch Details.
+- Delivery Status.
+
+### Sales Returns
+- Select original invoice.
+- Select returned products.
+- Enter return quantity.
+- Calculate tax adjustments.
+- Record return reason.
+- Generate return document.
+- Update inventory where enabled.
+
+### Credit Notes
+- Select customer.
+- Select original invoice.
+- Enter adjustment details.
+- Calculate applicable GST.
+- Generate credit note.
+- Update customer ledger.
+
+### Debit Notes
+- Select relevant transaction.
+- Enter reason.
+- Enter taxable amount.
+- Calculate tax.
+- Generate debit note.
+- Update accounting records.
+
+---
+
+# 10. CUSTOMER MANAGEMENT
+
+Create a complete Customer Management module.
+
+### Customer Listing
+
+Columns:
+- Customer Name.
+- Customer Code.
+- GSTIN.
+- Mobile.
+- Email.
+- State.
+- Opening Balance.
+- Outstanding.
+- Status.
+- Actions.
+
+### Add/Edit Customer
+
+Basic Information:
+- Customer Name.
+- Customer Type.
+- Contact Person.
+- Mobile Number.
+- Email.
+- PAN.
+- GSTIN.
+- GST Registration Type.
+
+Address:
+- Billing Address.
+- Shipping Address.
+- State.
+- City.
+- PIN Code.
+
+Financial Information:
+- Opening Balance.
+- Credit Limit.
+- Credit Period.
+- Payment Terms.
+- Default Sales Ledger.
+
+### Customer Details Page
+
+Create tabs:
+
+1. Overview.
+2. Sales Invoices.
+3. Payments.
+4. Credit Notes.
+5. Ledger.
+6. Statements.
+
+Display:
+- Total Sales.
+- Total Received.
+- Outstanding.
+- Overdue Amount.
+- Transaction History.
+
+Implement complete CRUD functionality.
+
+---
+
+# 11. PRODUCTS & SERVICES MANAGEMENT
+
+### Product Listing
+
+Columns:
+- Product Name.
+- SKU.
+- Category.
+- HSN/SAC.
+- Unit.
+- Selling Price.
+- Purchase Price.
+- GST Rate.
+- Status.
+- Actions.
+
+### Add/Edit Product
+
+- Product Name.
+- SKU.
+- Product Type: Goods / Services.
+- Category.
+- Description.
+- HSN/SAC.
+- Unit.
+- Selling Price.
+- Purchase Price.
+- MRP.
+- Discount.
+- GST Rate.
+- Tax Inclusive / Exclusive.
+
+Inventory Fields:
+- Opening Stock.
+- Available Stock.
+- Minimum Stock.
+- Warehouse.
+
+Create additional pages for:
+- Product Categories.
+- Units of Measurement.
+- HSN/SAC Master.
+- GST Rate Master.
+
+Implement CRUD.
+
+Products must automatically populate in invoice creation.
+
+---
+
+# 12. GST & TAXATION MODULE
+
+This is a primary module.
+
+## 12.1 GST Dashboard
+
+Display:
+- Total Outward Taxable Value.
+- Output CGST.
+- Output SGST.
+- Output IGST.
+- Input Tax Credit.
+- Net GST Liability.
+- GSTR-1 Status.
+- GSTR-3B Status.
+- Filing Calendar.
+
+Create charts and summary cards.
+
+## 12.2 GST Configuration
+
+- GSTIN.
+- Legal Business Name.
+- Trade Name.
+- GST Registration Type.
+- State.
+- Registration Date.
+- Return Filing Frequency.
+- Default GST Rates.
+- Reverse Charge Settings.
+
+## 12.3 GSTR-1
+
+Create a GSTR-1 preparation interface with:
+
+- B2B Invoices.
+- B2C Large.
+- B2C Others.
+- Export Invoices.
+- Credit/Debit Notes.
+- HSN Summary.
+- Document Summary.
+- Amendments.
+
+Display:
+- Invoice Count.
+- Taxable Amount.
+- CGST.
+- SGST.
+- IGST.
+- Total Tax.
+
+Features:
+- Select return period.
+- Generate summary.
+- Validate records.
+- Display errors.
+- Export demo JSON.
+- Download summary.
+- Mark as Demo Prepared or Demo Filed.
+
+## 12.4 GSTR-3B
+
+Create sections for:
+- Outward Taxable Supplies.
+- Zero-Rated Supplies.
+- Exempt Supplies.
+- Reverse Charge.
+- Eligible ITC.
+- Ineligible ITC.
+- Interest.
+- Late Fees.
+- Net Tax Liability.
+
+Provide calculations and summaries.
+
+## 12.5 GSTR-2A / GSTR-2B Reconciliation
+
+Create an interactive demo reconciliation interface.
+
+Features:
+- Import sample purchase data.
+- Match purchase invoices.
+- Show matched invoices.
+- Show missing invoices.
+- Show mismatched invoices.
+- Show duplicate invoices.
+- Identify GST amount differences.
+- Generate reconciliation summary.
+
+## 12.6 GST Reports
+
+Create:
+- GST Sales Register.
+- GST Purchase Register.
+- Output Tax Report.
+- Input Tax Credit Report.
+- HSN/SAC Summary.
+- Tax Rate-wise Summary.
+- GST Liability Report.
+- GST Reconciliation Report.
+
+All GST data should be calculated from actual prototype transactions.
+
+All filing operations must be clearly marked as simulated. Do not claim actual GST portal submission.
+
+---
+
+# 13. E-INVOICE MANAGEMENT
+
+Create:
+- E-Invoice Listing.
+- E-Invoice Details.
+- E-Invoice Generation.
+
+Display:
+- Invoice Number.
+- Customer.
+- GSTIN.
+- IRN Status.
+- IRN Number.
+- Acknowledgement Number.
+- Date.
+
+Provide a simulated generation workflow.
+
+Statuses:
+- Pending.
+- Generated (Demo).
+- Failed.
+- Cancelled.
+
+Do not fabricate official IRNs or signed QR codes.
+
+---
+
+# 14. E-WAY BILL MANAGEMENT
+
+Create:
+- E-Way Bill Listing.
+- Create E-Way Bill.
+- E-Way Bill Details.
+
+Fields:
+- Invoice Number.
+- Document Date.
+- Supplier Details.
+- Recipient Details.
+- Transporter ID.
+- Transport Mode.
+- Vehicle Number.
+- Distance.
+- Goods Details.
+
+Provide simulated generation and status updates.
+
+Clearly distinguish demo-generated records from government-issued E-Way Bills.
+
+---
+
+# 15. ACCOUNTING MODULE
+
+Create the following pages.
+
+### Chart of Accounts
+
+Categories:
+- Assets.
+- Liabilities.
+- Income.
+- Expenses.
+- Equity.
+
+Allow:
+- Add Ledger.
+- Edit Ledger.
+- View Ledger.
+- Activate/Deactivate.
+
+### Journal Entries
+
+Fields:
+- Journal Number.
+- Date.
+- Debit Account.
+- Credit Account.
+- Amount.
+- Narration.
+
+Implement double-entry validation.
+
+Total debit must equal total credit before saving.
+
+### General Ledger
+
+Display:
+- Account Name.
+- Opening Balance.
+- Debit.
+- Credit.
+- Closing Balance.
+- Transaction History.
+
+### Trial Balance
+
+Display:
+- Account.
+- Opening Debit.
+- Opening Credit.
+- Period Debit.
+- Period Credit.
+- Closing Debit.
+- Closing Credit.
+
+### Profit & Loss
+
+Display:
+- Revenue.
+- Direct Expenses.
+- Gross Profit.
+- Indirect Expenses.
+- Net Profit.
+
+### Balance Sheet
+
+Display:
+- Assets.
+- Liabilities.
+- Capital.
+- Current Assets.
+- Fixed Assets.
+- Current Liabilities.
+
+All financial reports must derive from underlying accounting entries.
+
+---
+
+# 16. PURCHASE MANAGEMENT
+
+Create:
+- Purchase Dashboard.
+- Purchase Bills.
+- Purchase Orders.
+- Purchase Returns.
+- Debit Notes.
+- Supplier Payments.
+
+### Purchase Bill Form
+
+Fields:
+- Supplier.
+- Supplier GSTIN.
+- Bill Number.
+- Bill Date.
+- Due Date.
+- Products.
+- HSN/SAC.
+- Quantity.
+- Rate.
+- Taxable Amount.
+- CGST.
+- SGST.
+- IGST.
+- Grand Total.
+
+Purchase transactions should automatically update:
+- Supplier Outstanding.
+- Purchase Ledger.
+- Input GST Summary.
+- Inventory where enabled.
+- Accounting Entries.
+- Payment Reports.
+
+---
+
+# 17. SUPPLIER MANAGEMENT
+
+Create:
+- Supplier Listing.
+- Add Supplier.
+- Edit Supplier.
+- Supplier Details.
+- Supplier Ledger.
+- Outstanding Payables.
+
+Display:
+- Supplier Name.
+- GSTIN.
+- PAN.
+- Contact Information.
+- Opening Balance.
+- Total Purchases.
+- Total Payments.
+- Outstanding.
+
+Implement CRUD.
+
+---
+
+# 18. BANKING MODULE
+
+Create:
+- Bank Accounts.
+- Bank Transactions.
+- Bank Transfers.
+- Bank Reconciliation.
+
+Bank Account Fields:
+- Bank Name.
+- Account Holder.
+- Account Number.
+- IFSC.
+- Branch.
+- Opening Balance.
+- Current Balance.
+
+Implement demo transactions, bank reconciliation and relevant accounting entries.
+
+Mask bank account numbers in display.
+
+---
+
+# 19. EXPENSE MANAGEMENT
+
+Create:
+- Expense Dashboard.
+- Expense Listing.
+- Add Expense.
+- Expense Categories.
+- Expense Details.
+
+Expense Fields:
+- Expense Number.
+- Expense Category.
+- Vendor.
+- Date.
+- Description.
+- Amount.
+- GST Rate.
+- Taxable Value.
+- GST Amount.
+- Payment Mode.
+- Attachment.
+
+Implement complete CRUD.
+
+Expenses should update accounting records and financial reports.
+
+---
+
+# 20. REPORTS & ANALYTICS
+
+Create a centralized Reports section.
+
+### Sales Reports
+- Sales Register.
+- Customer-wise Sales.
+- Product-wise Sales.
+- Monthly Sales.
+- Sales Return Report.
+
+### GST Reports
+- GSTR-1 Summary.
+- GSTR-3B Summary.
+- GST Liability.
+- Input Tax Credit.
+- HSN Summary.
+
+### Financial Reports
+- Profit & Loss.
+- Balance Sheet.
+- Trial Balance.
+- General Ledger.
+- Cash Book.
+- Bank Book.
+- Day Book.
+
+### Customer Reports
+- Customer Outstanding.
+- Aging Report.
+- Customer Ledger.
+
+### Payment Reports
+- Payment Collection.
+- Pending Payments.
+- Overdue Invoices.
+- Receipt Register.
+
+### Expense Reports
+- Expense Summary.
+- Category-wise Expenses.
+- Monthly Expenses.
+
+All reports must support:
+- Date range selection.
+- Financial year selection.
+- Search.
+- Sorting.
+- Filtering.
+- Excel/CSV export.
+- PDF download.
+- Print.
+
+Use actual underlying demo data.
+
+---
+
+# 21. NOTIFICATIONS MODULE
+
+Create a centralized notification center.
+
+Notification types:
+- New Invoice Created.
+- Payment Received.
+- Overdue Invoice.
+- GST Return Deadline.
+- E-Invoice Generation Error.
+- E-Way Bill Expiry.
+- Low Stock.
+- Important Business Activity.
+
+Features:
+- Read/Unread.
+- Mark as Read.
+- Clear Notification.
+- Notification History.
+- Navigate to related records.
+
+---
+
+# 22. SETTINGS MODULE
+
+Create separate settings pages.
+
+### Business Profile
+- Business Name.
+- Legal Name.
+- GSTIN.
+- PAN.
+- Address.
+- Contact Information.
+- Business Logo.
+
+### Financial Year
+- Financial Year Selection.
+- Start Date.
+- End Date.
+- Previous Financial Years.
+
+### GST Settings
+- GSTIN Configuration.
+- Registration Type.
+- Default GST Rates.
+- Reverse Charge.
+- Return Frequency.
+
+### Invoice Settings
+- Invoice Prefix.
+- Invoice Number Series.
+- Starting Number.
+- Invoice Template.
+- Logo.
+- Terms & Conditions.
+- Default Bank Details.
+
+### User & Role Management
+- Add User.
+- Edit User.
+- Assign Role.
+- Configure Permissions.
+- Activate/Deactivate.
+
+### General Settings
+- Currency.
+- Date Format.
+- Number Format.
+- Payment Modes.
+- Notification Preferences.
+- Theme.
+
+---
+
+# 23. MASTER DATA MANAGEMENT
+
+Maintain centralized master data for:
+- Customers.
+- Suppliers.
+- Products.
+- Services.
+- Product Categories.
+- Units.
+- GST Rates.
+- HSN/SAC Codes.
+- Payment Modes.
+- Expense Categories.
+- Chart of Accounts.
+- Branches.
+
+All forms should reuse these master records.
+
+---
+
+# 24. DEMO DATA REQUIREMENTS
+
+The application must not open with empty tables.
+
+Seed realistic, interconnected demo data.
+
+### Customers
+
+Create at least 10 customers.
+
+Include:
+- Customer Name.
+- GSTIN clearly marked as demo.
+- Mobile.
+- Email.
+- Address.
+- Opening Balance.
+- Credit Limit.
+
+Include registered and unregistered customers.
+
+### Suppliers
+
+Create at least 6 suppliers with complete demo information.
+
+### Products
+
+Create at least 15 products across different categories.
+
+Examples:
+- Laptop.
+- Keyboard.
+- Mouse.
+- Monitor.
+- Printer.
+- Office Chair.
+- Office Desk.
+- USB Cable.
+- Networking Equipment.
+- Stationery.
+
+Include SKU, HSN, unit, purchase price, selling price, GST rate and stock.
+
+Also create at least 5 services.
+
+### Sales Transactions
+
+Create:
+- 15 Sales Invoices.
+- 5 Quotations.
+- 5 Sales Orders.
+- 3 Sales Returns.
+- 3 Credit Notes.
+- 2 Debit Notes.
+
+Include different statuses:
+- Draft.
+- Finalized.
+- Paid.
+- Partially Paid.
+- Unpaid.
+- Overdue.
+- Cancelled.
+
+### Other Records
+
+Create:
+- 8 Purchase Bills.
+- 5 Expenses.
+- 5 Journal Entries.
+- Bank Transactions.
+- Demo GST Return Summaries.
+- Demo E-Invoices.
+- Demo E-Way Bills.
+- Payment Records.
+
+Ensure that records are logically interconnected.
+
+Example: Payments must refer to existing invoices. Credit notes must refer to existing invoices. Accounting entries must refer to their source transactions.
+
+Use consistent IDs and references.
+
+---
+
+# 25. COMPLETE CRUD FUNCTIONALITY
+
+All major modules must have working CRUD.
+
+Implement:
+- Create.
+- Read.
+- Update.
+- Delete/Cancel/Archive according to document type.
+
+Mandatory CRUD modules:
+- Customers.
+- Suppliers.
+- Products.
+- Services.
+- Categories.
+- Units.
+- Sales Invoices.
+- Quotations.
+- Sales Orders.
+- Purchase Bills.
+- Expenses.
+- Payments.
+- Credit Notes.
+- Debit Notes.
+- Bank Accounts.
+- Journal Entries.
+
+### CRUD Rules
+
+- Add opens a working form.
+- Edit opens a prefilled form.
+- View opens complete details.
+- Delete asks for confirmation.
+- Forms validate input.
+- Tables update immediately.
+- Changes persist after refresh.
+- Financial records should use controlled cancellation or reversal.
+- Prevent deletion of master records referenced by transactions.
+- Show meaningful success/error notifications.
+
+Every visible action must perform its advertised operation.
+
+Do not create decorative or non-functional buttons.
+
+---
+
+# 26. CENTRALIZED STATE AND DATA FLOW
+
+Use React Context API for centralized application state.
+
+Suggested contexts:
+- AuthContext.
+- BusinessContext.
+- CustomerContext.
+- ProductContext.
+- SalesContext.
+- PurchaseContext.
+- GSTContext.
+- AccountingContext.
+- PaymentContext.
+- NotificationContext.
+
+Use LocalStorage for persistence.
+
+Create reusable utilities for:
+- GST calculations.
+- Invoice totals.
+- Financial calculations.
+- Payment allocations.
+- Customer outstanding.
+- Supplier outstanding.
+- Accounting entries.
+- Dashboard statistics.
+- Report generation.
+- Currency formatting.
+- Date formatting.
+
+### Important Data Flow
+
+When a sales invoice is finalized:
+
+1. Save invoice.
+2. Update customer outstanding.
+3. Generate accounting entries.
+4. Update output GST.
+5. Update sales reports.
+6. Update dashboard.
+7. Generate notification.
+
+When payment is recorded:
+
+1. Save payment.
+2. Allocate payment against invoice.
+3. Update paid amount.
+4. Recalculate balance due.
+5. Update invoice status.
+6. Update customer ledger.
+7. Update bank/cash balance.
+8. Generate accounting entries.
+9. Update dashboard and reports.
+
+When a purchase bill is created:
+
+1. Save purchase bill.
+2. Update supplier outstanding.
+3. Update purchase ledger.
+4. Update input GST.
+5. Generate accounting entries.
+6. Update inventory where enabled.
+7. Update reports.
+
+When an expense is created:
+
+1. Save expense.
+2. Update expense ledger.
+3. Update cash/bank balance if paid.
+4. Generate accounting entries.
+5. Update expense reports.
+6. Update dashboard.
+
+When a finalized transaction is edited or cancelled, reverse or recalculate its dependent records correctly.
+
+Prevent duplicate accounting entries.
+
+Use unique transaction IDs and source references.
+
+Do not hardcode dashboard totals independently of transactions.
+
+---
+
+# 27. ACCOUNTING BUSINESS LOGIC
+
+Implement basic double-entry accounting.
+
+Example: Sales Invoice of ₹11,800 including ₹1,800 GST.
+
+Debit:
+- Customer Account: ₹11,800.
+
+Credit:
+- Sales Account: ₹10,000.
+- Output GST Account: ₹1,800.
+
+Payment Received:
+
+Debit:
+- Bank Account: ₹11,800.
+
+Credit:
+- Customer Account: ₹11,800.
+
+Purchase and expense transactions must generate corresponding entries.
+
+Ensure:
+- Total Debits = Total Credits.
+- Every finalized transaction has valid accounting entries.
+- Draft transactions do not affect finalized financial reports.
+- Cancelled transactions are reversed or excluded correctly.
+- Credit notes adjust the original financial and GST impact.
+- Reports reflect actual ledger balances.
+
+Use a consistent accounting entry structure.
+
+---
+
+# 28. VALIDATION RULES
+
+Implement frontend validation for:
+
+- Mandatory fields.
+- Valid email format.
+- Indian mobile number format.
+- GSTIN format and checksum.
+- PAN format.
+- HSN/SAC format as applicable.
+- Quantity greater than zero.
+- Non-negative price.
+- Discount restrictions.
+- Valid invoice date.
+- Valid due date.
+- Unique document numbers.
+- Valid payment allocation.
+- Balanced journal entries.
+
+Do not make real GSTIN verification API calls.
+
+Clearly distinguish format validation from government verification.
+
+Do not hardcode changing GST statutory thresholds, exemptions or filing rules as universal rules.
+
+---
+
+# 29. REUSABLE COMPONENTS AND PROJECT STRUCTURE
+
+Use reusable components.
+
+Suggested structure:
+
+src/
+  components/
+    layout/
+    common/
+    dashboard/
+    forms/
+    tables/
+    charts/
+    modals/
+  pages/
+    Dashboard/
+    Sales/
+    Purchase/
+    Customers/
+    Suppliers/
+    Products/
+    GST/
+    EInvoice/
+    EWayBill/
+    Accounting/
+    Banking/
+    Expenses/
+    Reports/
+    Notifications/
+    Settings/
+  context/
+  hooks/
+  utils/
+  data/
+  routes/
+  assets/
+
+Reusable components:
+- AppLayout.
+- Sidebar.
+- Topbar.
+- PageHeader.
+- Breadcrumbs.
+- StatCard.
+- DataTable.
+- SearchInput.
+- FilterPanel.
+- DateRangePicker.
+- StatusBadge.
+- FormField.
+- SearchableSelect.
+- ConfirmationModal.
+- ToastNotification.
+- InvoiceItemTable.
+- InvoiceSummary.
+- InvoicePreview.
+- EmptyState.
+- LoadingState.
+- Pagination.
+
+Keep calculations, UI components, state management and seed data separate.
+
+---
+
+# 30. DEVELOPMENT APPROACH
+
+Develop the application in a structured sequence.
+
+1. Set up application architecture and design system.
+2. Build main layout, sidebar, header and routing.
+3. Implement demo authentication.
+4. Create interconnected seed data.
+5. Implement LocalStorage persistence.
+6. Build dashboard and interactive charts.
+7. Develop Customers and Products.
+8. Develop Sales Billing and Invoicing.
+9. Develop Payments and Outstanding Management.
+10. Develop GST Dashboard and GST Reports.
+11. Develop Purchase and Suppliers.
+12. Develop Expenses and Banking.
+13. Develop Accounting.
+14. Develop E-Invoice and E-Way Bill simulations.
+15. Develop Reports and Notifications.
+16. Develop Settings.
+17. Test complete business workflows.
+18. Fix UI and functional issues.
+
+Do not skip modules.
+
+Do not replace complex pages with placeholder screens.
+
+If the application exceeds one-generation limits, prioritize a complete working foundation and continue implementing modules incrementally without breaking existing functionality.
+
+---
+
+# 31. FINAL TESTING REQUIREMENTS
+
+Before considering the prototype complete, verify all of the following.
+
+### UI Testing
+- Consistent sidebar and header.
+- All navigation pages load.
+- Responsive layouts.
+- No broken or overlapping components.
+- Proper tables and forms.
+- Consistent design system.
+
+### Functional Testing
+- Login works.
+- All CRUD operations work.
+- Search works.
+- Filters work.
+- Sorting works.
+- Pagination works.
+- Invoice calculations work.
+- GST calculations work.
+- Payment allocation works.
+- Dashboard updates dynamically.
+- Charts use actual demo data.
+- PDF generation works.
+- LocalStorage persistence works.
+- Reset Demo Data works.
+
+### End-to-End Business Testing
+
+Test this exact workflow:
+
+1. Login.
+2. Add a customer.
+3. Add a product.
+4. Create a sales invoice.
+5. Apply GST.
+6. Verify tax calculation.
+7. Save invoice.
+8. Preview and download PDF.
+9. Record partial payment.
+10. Verify customer outstanding.
+11. Record remaining payment.
+12. Verify invoice status becomes Paid.
+13. Verify customer ledger.
+14. Verify accounting entries.
+15. Verify GST dashboard.
+16. Verify sales reports.
+17. Create credit note.
+18. Verify corresponding financial adjustments.
+
+Also test:
+- Purchase bill to supplier outstanding.
+- Purchase bill to input GST.
+- Expense to accounting entry.
+- Sales return to customer balance.
+- Bank receipt to bank balance.
+- Journal entry to trial balance.
+- Financial reports after transactions.
+
+---
+
+# 32. FINAL DEVELOPMENT INSTRUCTIONS
+
+Build a complete, polished and interactive accounting SaaS prototype.
+
+The result must feel like a real accounting software product, not a static design concept.
+
+### Highest Priorities
+
+1. Excellent professional UI/UX.
+2. Complete page coverage.
+3. Fully functional CRUD.
+4. Realistic interconnected demo data.
+5. Accurate invoice calculations.
+6. Accurate GST calculations.
+7. Connected accounting workflows.
+8. Dynamic dashboard.
+9. Functional reports.
+10. Reliable data persistence.
+
+### Strictly Avoid
+
+- Building only a dashboard.
+- Empty module pages.
+- Inactive navigation links.
+- Buttons without functionality.
+- Static dashboard numbers.
+- Unrelated random demo records.
+- Fabricated government integration results.
+- TypeScript.
+- Unnecessary dependencies.
+- Broken data relationships.
+- Duplicated accounting entries.
+
+**FINAL EXPECTATION:**
+
+Deliver a complete HostBooks-inspired Accounting, Sales Billing and GST Management SaaS prototype for an Indian business.
+
+The application must include all specified pages, professional UI, working CRUD operations, realistic demo data, interactive charts, automated calculations and interconnected workflows.
+
+Sales Billing and GST Management must be the central focus, while all supporting accounting and business modules must remain accessible and functional.
+
+Build the application as a cohesive product with consistent design and business logic throughout.
